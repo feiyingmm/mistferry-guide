@@ -1,0 +1,1 @@
+{"name":"mistferry-guide","private":true,"type":"module","version":"0.1.0","scripts":{"dev":"vitepress dev --host 127.0.0.1 --port 5178","build":"vitepress build","preview":"vitepress preview --host 127.0.0.1 --port 4178"},"devDependencies":{"vitepress":"1.6.4","vue":"3.5.13"}}
