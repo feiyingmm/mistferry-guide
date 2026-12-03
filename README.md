@@ -2,7 +2,7 @@
 
 面向 Windows 和 Android 用户的中文图文操作手册，覆盖普通配置、岚渡共享配置、三机场独立刷新、固定 SOCKS5、GitHub 配对、迁移、网络接管和排错。
 
-软件仓库为 https://github.com/feiyingmm/mistferry ，本仓库为独立静态站。当前指南按软件 0.9.5 与核验源码 1e086ff 编写。
+在线指南：[岚渡使用指南](https://feiyingmm.github.io/mistferry-guide/)。软件仓库为 https://github.com/feiyingmm/mistferry ，本仓库为独立静态站。当前指南按软件 0.9.5 与核验源码 1e086ff 编写。
 
 ## 本地启动
 
@@ -28,3 +28,22 @@ npm run preview
 ## 维护
 
 新增页面时同时维护 .vitepress/config.mts 的导航。更新截图前检查地址、账号、密钥和其他应用浮层。软件功能以源码与实测为准，尚未启用的功能在页面标注。保留源码和上游项目的 GPL-3.0 归属，参考资料列在 reference/evidence.md。
+
+## GitHub Pages 与本地仓库布局
+
+指南仓库独立于软件仓库检出，两个目录应并列，例如 app/mistferry 与 app/mistferry-guide；不再把指南克隆到软件的 docs 目录。
+
+Pages使用GitHub Actions构建，仅上传 .vitepress/dist。工作流在当前发布分支或main收到推送时自动部署，也可在Actions手动运行。构建以 /mistferry-guide/ 作为SITE_BASE，保证手机和电脑打开同一网址时图片、搜索与导航地址正确。
+
+当前GitHub套餐不支持私库Pages，因此仅指南源码仓库公开；软件与配置仓库保持私有。工作流只读取本仓库，不需要配置仓库token，也不下载私人订阅或密钥。
+
+本地手工复现Pages构建：
+
+```powershell
+# 缓存仍放D盘，构建GitHub Pages的子路径版本。
+$env:npm_config_cache = 'D:/dev/npm-cache'
+$env:SITE_BASE = '/mistferry-guide/'
+npm run build
+# 预览时使用同样的SITE_BASE，访问输出的子路径地址。
+npm run preview
+```
