@@ -4,11 +4,11 @@
 
 | 平台 | 文件 | 使用方法 |
 |---|---|---|
-| Windows x64 | `MistFerry-0.9.5-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
-| Windows x64 便携 | `MistFerry-0.9.5-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
-| Android ARM64 | `MistFerry-0.9.5-android-arm64.apk` | 在手机文件管理器打开安装 |
+| Windows x64 | `MistFerry-0.9.6-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
+| Windows x64 便携 | `MistFerry-0.9.6-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
+| Android ARM64 | `MistFerry-0.9.6-android-arm64.apk` | 在手机文件管理器打开安装 |
 
-本机交付包位于 `D:/dev/releases/MistFerry`。软件仓库保存源码，仓库存在并不代表已有 GitHub Release 安装包。当前源码后续编译结果与已交付包见[版本与更新](../settings/update.md)。
+先打开[下载安装页](./download.md)取得正式文件。本机产物同时保留在 `D:/dev/releases/MistFerry`。软件Releases为私有，需登录有仓库读取权限的GitHub账号。
 
 ## Windows 安装
 

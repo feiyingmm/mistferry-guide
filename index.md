@@ -6,6 +6,8 @@ outline: false
 
 按真实界面学习每个功能，完成 Windows 和 Android 的本地代理配置。
 
+[下载 Windows / Android 0.9.6 安装包](./start/download.md) · 软件私库下载需登录有权限的 GitHub 账号。
+
 <StartRoutes />
 
 <AppShot src="/shots/shared-top.png" caption="共享代理配置是岚渡新增的配置入口。先学会添加来源、应用，再学习固定出口与 GitHub。" />
@@ -29,7 +31,7 @@ outline: false
 
 ## 对应哪个版本
 
-指南适用岚渡 0.9.5 的 Windows 与 Android 客户端，功能核对至源码提交 1e086ff，截图中 PRE 属于预发布构建的界面标识。功能开放情况以[全部功能索引](reference/features.md)和[当前限制](reference/changes.md)为准。
+当前下载版为岚渡0.9.6；Windows与Android操作截图来自0.9.5，相关功能流程延续使用，功能核对至源码提交 1e086ff，截图中 PRE 属于预发布构建的界面标识。功能开放情况以[全部功能索引](reference/features.md)和[当前限制](reference/changes.md)为准。
 
 [查看所有功能](reference/features.md) · [遇到问题](reference/troubleshooting.md) · [安装与升级](start/install.md)
 
