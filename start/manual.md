@@ -21,7 +21,7 @@
 
 <ShotPair topic="ws-empty" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="打开配置页面，尚无普通运行配置时点击添加配置。" />
 
-<ShotPair topic="ws-import-menu" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="同一添加菜单包含组合订阅、单条来源、手动节点和其它导入方式。" />
+<ShotPair topic="ws-import-menu" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 菜单整理前" caption="菜单整理前的开发截图：组合订阅、单条来源和原有导入方式继续保留；图中手动节点快捷管理项已移除，录入节点请到工具 → 进阶配置 → 自定义资源 → 代理。" />
 
 ## 路线一：只有一家机场，先直接导入
 
@@ -80,7 +80,7 @@ Windows 开关区别见[系统代理](../network/system.md)和[虚拟网卡](../
 
 ### 先录入几个 SOCKS5
 
-1. 打开「添加配置 → 手动节点」。页面标题为「代理」。
+1. 打开「工具 → 进阶配置 → 自定义资源 → 代理」，进入手动节点库。
 2. 点添加，选择代理类型 socks5。
 3. 填写节点名称、服务器、端口，以及服务商给的用户名、密码。名称是你自己看的标签；服务器和认证必须使用真实服务参数。
 4. 保存后逐个添加第二、第三个节点。节点可以随时回到同一页面编辑，不需要把全部内容写进一个隐藏的共享表单。

@@ -12,7 +12,7 @@
 | 第一次进入应用 | 阅读免责声明，点一次同意 | [从零配置](../start/manual.md) |
 | 只有一个原始订阅 | 添加链接，下载，选中并启动 | [导入方式](../profiles/import.md) |
 | 有多家机场 | 每家建一条来源，再建立组合 | [单条来源](../shared/sources.md)、[组合](../shared/overview.md) |
-| 自己录多个 SOCKS5 | 手动节点库添加，也可批量导入 URI／YAML | [手动节点](../profiles/custom.md) |
+| 自己录多个 SOCKS5 | 工具 → 进阶配置 → 自定义资源 → 代理；支持批量导入 URI／YAML | [手动节点](../profiles/custom.md) |
 | 想复用一组手动节点 | 建命名手动来源，组合引用它 | [手动来源](../shared/sources.md#手动来源怎样建) |
 | 导入以前配置 | 按来源和格式迁移，检查原件与不支持项 | [迁移](../sync/migration.md) |
 | 换电脑或手机 | 绑定同一仓库／分支和恢复密钥，预览并接受整套配置 | [GitHub 从零](../start/github.md) |

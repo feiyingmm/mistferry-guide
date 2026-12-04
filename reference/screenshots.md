@@ -14,7 +14,7 @@
 
 <ShotPair topic="ws-empty" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="空白配置页面与添加配置按钮。" />
 
-<ShotPair topic="ws-import-menu" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="新版普通导入菜单。" />
+<ShotPair topic="ws-import-menu" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 菜单整理前" caption="菜单整理前的开发截图：组合订阅、单条来源和原有导入方式继续保留；图中手动节点快捷管理项已移除，录入节点请到工具 → 进阶配置 → 自定义资源 → 代理。" />
 
 <ShotPair topic="ws-source-form" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="逐家填写独立订阅来源。" />
 
@@ -22,7 +22,7 @@
 
 ## 新版：手动节点、同步与迁移
 
-<ShotPair topic="ws-tools" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="新版工具入口：在设置分区编辑手动节点、资源、覆写项、脚本及 GitHub 同步。" />
+<ShotPair topic="ws-tools" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 菜单整理前" caption="菜单整理前的开发截图：图中设置区的手动节点、资源、覆写项、脚本重复入口已移除；当前路径见本页说明或手动配置教程。" />
 
 <ShotPair topic="ws-socks-form" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="选择 socks5 后填写名称、服务器、端口与服务商要求的认证。" />
 
