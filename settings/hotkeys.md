@@ -2,8 +2,6 @@
 
 快捷键是桌面功能。Android 用底部导航、通知和系统 VPN 入口，不需要配置桌面全局热键。
 
-<ShotPair topic="hotkeys" caption="Windows 快捷键管理；Android 不提供同一桌面快捷键表单。" />
-
 ## 设置一个快捷键
 
 1. 「工具 → 快捷键管理」。

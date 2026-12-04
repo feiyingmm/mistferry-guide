@@ -1,9 +1,5 @@
 # 安装 Windows 与 Android
 
-::: info 先看对应版本
-下方文件名是当前正式 0.9.6。配置工作区新版尚未发布，新增来源／组合／完整 GitHub 同步按相应页面的版本提示理解。安装正式旧包不会自动出现新版入口。
-:::
-
 ## 普通使用最少准备什么
 
 | 项目 | 是否必需 | 从哪里取得、为什么需要 |
@@ -31,9 +27,9 @@ GitHub 同步是可选路径。个人 GitHub Free 支持私有仓库，普通配
 
 | 平台 | 文件 | 使用方法 |
 |---|---|---|
-| Windows x64 | `MistFerry-0.9.6-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
-| Windows x64 便携 | `MistFerry-0.9.6-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
-| Android ARM64 | `MistFerry-0.9.6-android-arm64.apk` | 在手机文件管理器打开安装 |
+| Windows x64 | `MistFerry-0.10.1-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
+| Windows x64 便携 | `MistFerry-0.10.1-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
+| Android ARM64 | `MistFerry-0.10.1-android-arm64.apk` | 在手机文件管理器打开安装 |
 
 先打开[下载安装页](./download.md)取得正式文件。本机产物同时保留在 `D:/dev/releases/MistFerry`。软件Releases为私有，需登录有仓库读取权限的GitHub账号。
 
@@ -60,5 +56,3 @@ Windows 当前安装器没有商业代码签名。按照你取得的可信交付
 ## 安装完成的标准
 
 看到界面只代表软件已安装。之后还要完成“配置已应用 → 本机代理或 VPN 启动 → 新请求走预期链路”。[第一次手动配置](manual.md)给出完整步骤。
-
-<ShotPair topic="about" caption="Windows与Android对应入口；详细步骤见上文，界面按设备宽度调整。" />

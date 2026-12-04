@@ -2,15 +2,13 @@
 
 「工具 → 关于」查看应用版本、项目与许可信息。PRE 是构建标记，不是购买套餐、订阅过期或节点故障提示。
 
-<ShotPair topic="about" caption="关于页帮助确认当前软件版本与来源。" />
-
 ## 更新前
 
 记录当前版本，保存重要配置及配对密钥。检查新包平台、CPU架构和签名来源，避免把 Android x64 模拟器包装到通常使用 arm64 的手机。
 
 ## 更新方式
 
-当前正式包为[0.9.6](https://github.com/feiyingmm/mistferry/releases/tag/v0.9.6)，Windows安装器/便携ZIP与Android ARM64 APK见[下载页](../start/download.md)。先保存必要配置，再使用同来源、同签名的新包升级。
+当前正式包为[0.10.1](https://github.com/feiyingmm/mistferry/releases/tag/v0.10.1)，Windows安装器/便携ZIP与Android ARM64 APK见[下载页](../start/download.md)。先保存必要配置，再使用同来源、同签名的新包升级。
 
 软件仓库仍为私有，发行页与附件需要有仓库读取权限的GitHub账号。应用内自动检查或下载受私库认证与网络条件限制；首次升级使用浏览器登录后从发行页手动下载。不要把配置私库令牌输入公开指南，也不要用上游FlClash包替代岚渡更新。
 

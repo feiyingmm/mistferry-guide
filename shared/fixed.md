@@ -1,13 +1,6 @@
 # 多个固定 SOCKS5：每个出口独立选择前置
 
-::: info 新版说明
-本页为配置工作区新版教程，尚未发布到 Releases。正式包版本见[下载页](../start/download.md)。
-:::
-
 你可以有两台、五台或更多 SOCKS5。普通节点定义保存在手动节点库；需要自动换前置的出口，再为指定配置建立固定出口绑定。没有一个写死给所有配置共用的唯一 SOCKS5。
-
-
-<ShotPair topic="ws-fixed-form" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="每个 SOCKS5 独立绑定前置来源和探测参数，未启用的节点仍可普通使用。" />
 
 ## 前置与末端分别是什么
 

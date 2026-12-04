@@ -2,8 +2,6 @@
 
 系统代理把 Windows 支持该设置的应用引向本机内核。浏览器通常支持，但部分终端、游戏和自带网络栈的软件会忽略它。
 
-<ShotPair topic="network" caption="网络设置在两端不同：Windows 提供系统代理；Android 以 VPN 接管，并可为 VPN 声明 HTTP 代理。" />
-
 ## 开启步骤
 
 1. 选好配置，启动岚渡。

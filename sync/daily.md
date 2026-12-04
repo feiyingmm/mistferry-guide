@@ -1,11 +1,6 @@
 # Windows 与 Android 日常同步
 
-::: info 新版说明
-本页对应尚未发布的配置工作区新版。同步对象是原生配置及关系，编辑仍在来源、节点、组、规则、资源、覆写和脚本各自页面完成。
-:::
-
 两端绑定同一个私有仓库和分支，并使用对应工作区的同一恢复密钥；PAT 可以各不相同。设备分别运行自己的代理，GitHub 不转发网站流量。
-
 
 ## 最常用的一轮：电脑修改，手机接收
 
@@ -18,25 +13,25 @@
 
 反向由手机修改再给电脑使用，步骤相同。无需在手机安装 Git，也无需电脑保持开机。
 
-<ShotPair topic="workspace-online-sync" androidDevice="小米 10 真机" buildLabel="0.10.0-dev.4" caption="电脑确认推送后显示新的提交短号。手机在同一同步页点「拉取并应用仓库配置」。图中已遮盖私库名称。" />
+<ShotPair topic="workspace-online-sync" androidDevice="小米 10 真机" caption="电脑确认推送后显示新的提交短号。手机在同一同步页点「拉取并应用仓库配置」。图中已遮盖私库名称。" />
 
 ## 拉取后核对订阅、覆写和出口
 
 在「订阅管理」点另一张卡片的空白区域，再切回原来的卡片。高亮显示当前订阅。「Sub-Store」用于管理组成订阅的来源和节点处理操作。换出口时打开「代理组」，同一张订阅卡片可以有多个出口。
 
-<ShotPair topic="workspace-live-profiles" androidDevice="小米 10 真机" buildLabel="0.10.0-dev.5" caption="两端都能在单订阅和组合订阅之间切换。图中蓝色卡片是当前的组合订阅。" />
+<ShotPair topic="workspace-live-profiles" androidDevice="小米 10 真机" caption="两端都能在单订阅和组合订阅之间切换。图中蓝色卡片是当前的组合订阅。" />
 
 Windows 在左侧点「覆写」，Android 从「工具」进入「覆写」。本次恢复的 JavaScript 和 YAML 各有一张卡片，都显示「全局启用」。点卡片可以打开原文。
 
-<ShotPair topic="workspace-live-overrides" androidDevice="小米 10 真机" buildLabel="0.10.0-dev.5" caption="恢复后两条覆写各显示一次，名称、文件类型和全局启用状态均可直接核对。" />
+<ShotPair topic="workspace-live-overrides" androidDevice="小米 10 真机" caption="恢复后两条覆写各显示一次，名称、文件类型和全局启用状态均可直接核对。" />
 
 在「代理组」展开「统一出口」，依次选「机场节点智能选择」和「静态链路智能选择」，每次切换后重新打开出口 IP 查询。Windows 测试请求显式经过岚渡的本机混合端口；手机请求经过岚渡代理，并检查 Android 系统中已连接的 VPN 属于岚渡。此次两端的静态链路测得同一出口，机场智能选择分别选中了不同出口。实际地址取决于自己的节点和当次选择。
 
-<ShotPair topic="workspace-live-groups" androidDevice="小米 10 真机" buildLabel="0.10.0-dev.5" caption="统一出口的两种可选链路。蓝色勾显示当前选择，卡片上的毫秒数为测速结果。" />
+<ShotPair topic="workspace-live-groups" androidDevice="小米 10 真机" caption="统一出口的两种可选链路。蓝色勾显示当前选择，卡片上的毫秒数为测速结果。" />
 
-检查组合引用时，在订阅卡片右侧「⋮」中打开编辑页。本次两端都显示 30 条规则、6 个外部资源。点开「外部资源」，「代理」下有三机场统一节点池 1 项，「规则」下有规则集 5 项，外层数字统计两栏之和。dev.6 修复了旧开发版恢复后因组合缺少更新时间而误报「代理集不存在」的问题。对已有的这份配置，直接升级再打开即可。若自己的配置仍有警告，点进相应策略组核对实际引用的节点池名称及成员。
+检查组合引用时，在订阅卡片右侧「⋮」中打开编辑页。本次两端都显示 30 条规则、6 个外部资源。点开「外部资源」，「代理」下有三机场统一节点池 1 项，「规则」下有规则集 5 项，外层数字统计两栏之和。若自己的配置仍有警告，点进相应策略组核对实际引用的节点池名称及成员。
 
-<ShotPair topic="workspace-restored-editor" androidDevice="小米 10 真机" buildLabel="0.10.0-dev.6" caption="两端现有组合的编辑页，显示同样的规则和外部资源数量。本例沿用已恢复的配置。" />
+<ShotPair topic="workspace-restored-editor" androidDevice="小米 10 真机" caption="两端现有组合的编辑页，显示同样的规则和外部资源数量。本例沿用已恢复的配置。" />
 
 ## 同步页每一块的意思
 
@@ -55,8 +50,6 @@ Windows 在左侧点「覆写」，Android 从「工具」进入「覆写」。�
 
 已绑定设备的首屏显示日常操作。绑定管理、恢复密钥、历史、离线备份和清空入口在「更多」中，具体动作随当前状态出现。首次面对已有远端工作区，没有共同基线时应先明确整套导入，不提供“顺手把两套都混进去”的隐式操作。
 
-<ShotPair topic="ws-github-local-edit" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="手机在原生规则页改为 m.test，推送后电脑接受，也在原生规则页显示 m.test。" />
-
 ## 两端同时改了不同东西
 
 例如电脑改规则 A，手机改脚本 B。先后推送时，第二台需要重新预览：三方比较使用最后接受版本，能把不同 UUID 对象的独立变化形成合并候选，再做关系与配置校验。
@@ -72,8 +65,6 @@ Windows 在左侧点「覆写」，Android 从「工具」进入「覆写」。�
 A 设备刚刷新，B 设备仍使用自己的成功输入是正常状态；两端各自继续下载。两端同身份只更新缓存，不应该制造“你们同时编辑了规则”的冲突。
 
 普通推送保存配置。新设备按来源地址下载节点和规则；已有设备可以继续使用身份匹配的本机缓存。若需携带离线缓存，到「更多」单独上传离线备份，操作见[加密包与 Releases](./export.md)。
-
-<ShotPair topic="ws-github-published" androidDevice="小米 10 真机，Android 13" buildLabel="0.10.0-dev.1 开发验证版" caption="推送成功显示实际提交短号；另一台设备仍需预览并应用。" />
 
 ## 本地保存、运行与远端是三个状态
 

@@ -1,14 +1,10 @@
 # 架构：编辑、同步和实际代理如何连接
 
-::: info 新版范围
-本页介绍配置工作区改造的结构与同步协议，尚未发布。原子同步、补偿恢复和双端界面以本轮最终集成验收为准；旧 0.9.6 的单文件共享配置属于迁移输入。
-:::
-
 **每台设备保存可编辑的原生配置，运行自己的 Mihomo。GitHub 保存整套配置的版本，不参与每个网站请求的转发。** 手机配好后，电脑可以关机；手机仍要有自己的网络并能连接配置中的服务器。
 
 <div class="flow-strip"><span>原始订阅／手动节点<br>本机独立刷新与编辑</span><span>→ 组合、组、规则、覆写<br>生成本机运行配置</span><span>→ 本机 Mihomo<br>Windows 接管／Android VPN</span></div>
 
-<div class="flow-strip"><span>Windows 原生配置对象</span><span>↔ 私有 GitHub 仓库<br>workspace.yaml + 两份 age 密文</span><span>↔ Android 原生配置对象</span></div>
+<div class="flow-strip"><span>Windows 原生配置对象</span><span>↔ 私有 GitHub 仓库<br>workspace.yaml + private.age</span><span>↔ Android 原生配置对象</span></div>
 
 ## 1．唯一可编辑数据在哪里
 
@@ -76,7 +72,6 @@ UUID 与本地整数 ID 分开：两台设备上相同整数可能代表不同�
 | lib/providers/actions/workspace.dart | 原生编辑动作、刷新与发布协调 |
 | lib/providers/actions/setup.dart | 原生配置编译与校验 |
 | lib/views/profiles/ | 配置、组合、覆写、节点等界面 |
-| lib/features/shared_config/ | 旧版兼容、已有 age／安全存储与 GitHub API 复用资产 |
 | core/ | Mihomo wrapper、事件、完整链健康保护与校验接口 |
 | android/、windows/ | VPN、系统代理、原生服务与平台存储 |
 
