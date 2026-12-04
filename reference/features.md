@@ -66,7 +66,7 @@
 | 私库绑定 | 每台设备各自保存令牌，绑定相同仓库和分支 | [令牌](../sync/credentials.md) |
 | 全套对象与资源 | 包含引用关系与必要文件，恢复后在原页面编辑 | [首次推送](../sync/create.md) |
 | 敏感正文 age 加密 | 令牌和工作区私钥本机留存；订阅、节点认证等业务凭据加密同步 | [隐私](../settings/privacy.md) |
-| 三文件原子提交 | 同一提交关联 workspace.yaml、private.age、recovery.age | [日常同步](../sync/daily.md) |
+| 配置原子提交 | 同一提交关联 workspace.yaml、private.age；离线包按需保存到配置私库 Releases | [日常同步](../sync/daily.md) |
 | 预览、三方比较与冲突 | 不同对象可合并，同对象变化明确处理，不强推覆盖 | [冲突](../sync/recovery.md) |
 | 历史恢复提案 | 应用后形成新变更，再以当前远端为父推送新提交 | [恢复](../sync/recovery.md) |
 | 旧版只读迁移 | profile.yaml 作为旧版输入，不双写新旧协议 | [迁移](../sync/migration.md) |
