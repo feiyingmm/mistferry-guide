@@ -27,9 +27,9 @@ GitHub 同步是可选路径。个人 GitHub Free 支持私有仓库，普通配
 
 | 平台 | 文件 | 使用方法 |
 |---|---|---|
-| Windows x64 | `MistFerry-0.10.1-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
-| Windows x64 便携 | `MistFerry-0.10.1-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
-| Android ARM64 | `MistFerry-0.10.1-android-arm64.apk` | 在手机文件管理器打开安装 |
+| Windows x64 | `MistFerry-0.10.2-windows-amd64-setup.exe` | 安装器安装，当前本机默认 D:/dev/MistFerry |
+| Windows x64 便携 | `MistFerry-0.10.2-windows-amd64-portable.zip` | 完整解压，运行 MistFerry.exe |
+| Android ARM64 | `MistFerry-0.10.2-android-arm64.apk` | 在手机文件管理器打开安装 |
 
 先打开[下载安装页](./download.md)取得正式文件。本机产物同时保留在 `D:/dev/releases/MistFerry`。软件Releases为私有，需登录有仓库读取权限的GitHub账号。
 
